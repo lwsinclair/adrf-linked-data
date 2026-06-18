@@ -1,0 +1,8 @@
+{
+  "bundle": "t005_weighted_freq_transpose",
+  "source_file": "ACS_state_person.sas",
+  "source_blob_sha": "6a614d8c4fa86e62779567b823c1405dee17db42",
+  "source_commit": "db63b7279d1053179dd4d35b647e43268aa341e5",
+  "tier": "real_data",
+  "notes": "Person-weight PROC FREQ by year x state then PROC TRANSPOSE to wide (SEX_1, SEX_2); macro %m1 body resolved for one variable with inline ACS sample."
+}

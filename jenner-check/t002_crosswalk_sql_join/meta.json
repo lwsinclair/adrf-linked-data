@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_crosswalk_sql_join",
+  "source_file": "cross_walks.sas",
+  "source_blob_sha": "bacb128c49758dbbd38c5813763f2e23ea96f1d5",
+  "source_commit": "db63b7279d1053179dd4d35b647e43268aa341e5",
+  "tier": "real_data",
+  "notes": "PROC SQL inner join chaining two crosswalks on (county,tract), then afact=afact1*afact2; two source crosswalks supplied inline."
+}

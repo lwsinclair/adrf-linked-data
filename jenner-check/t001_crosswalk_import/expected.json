@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-18T16:03:04Z",
+  "_captured_run_id": "r_019edb72bd127cc18f5f086ae4a28e47",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote census2000Topuma2000 (8 rows, 8 columns).",
+    "NOTE: PROC CONTENTS completed: 8 observations, 8 variables",
+    "NOTE: PROC PRINT completed: 8 observations printed, 8 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

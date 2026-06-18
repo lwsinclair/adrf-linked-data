@@ -1,0 +1,37 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA person_2015
+
+NOTE: Processing inline DATALINES (9 lines)
+
+NOTE: Read 9 rows from DATALINES.
+NOTE: Wrote person_2015 (9 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=person_2015
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 9 rows from person_2015.
+NOTE: Wrote person_2015 (9 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC FREQ
+NOTE: Output dataset sex_num has 6 observations and 5 variables.
+NOTE: PROC FREQ statement used.
+NOTE: DATA sex_num_1
+
+
+NOTE: Read 6 rows from sex_num.
+NOTE: Wrote sex_num_1 (6 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC TRANSPOSE data=sex_num_1
+
+NOTE: Created 3 rows.
+NOTE: Output written to /tmp/work/work/ee141f7c-d2cf-4ec0-866a-2ddd7fadb8e2/sex_wide.avro.
+NOTE: PROC PRINT data=sex_wide
+
+NOTE: PROC PRINT completed: 3 observations printed, 5 variables

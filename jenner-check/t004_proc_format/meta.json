@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_proc_format",
+  "source_file": "HMDA_state_1009.sas",
+  "source_blob_sha": "2202e65e83f69b9ab7956ba24741c39fc36fa025",
+  "source_commit": "db63b7279d1053179dd4d35b647e43268aa341e5",
+  "tier": "real_data",
+  "notes": "PROC FORMAT race_f (numeric) and $TYP_f (character) recoding maps applied via PUT and tabulated with PROC FREQ."
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_crosswalk_import",
+  "source_file": "cross_walks.sas",
+  "source_blob_sha": "bacb128c49758dbbd38c5813763f2e23ea96f1d5",
+  "source_commit": "db63b7279d1053179dd4d35b647e43268aa341e5",
+  "tier": "real_data",
+  "notes": "DSD/MISSOVER character INFILE import of a Census geographic-correspondence crosswalk; network CSV path replaced with the same records inline."
+}

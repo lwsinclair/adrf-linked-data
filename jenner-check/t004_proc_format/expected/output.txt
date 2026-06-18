@@ -1,0 +1,27 @@
+
+  Obs  race  prch_typ  race_cat  prch_cat
+-----  ----  --------  --------  --------
+    1     1  1         B         FNMA
+    2     2  2         H         GNMA
+    3     3  3         W         FHLMC
+    4     4  9         AS        OTHER
+    5     7  X         O         OTHER
+
+                                                   The FREQ Procedure
+
+                                      Cumulative    Cumulative
+race_cat    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+AS                  1     20.00            1        20.00
+B                   1     20.00            2        40.00
+H                   1     20.00            3        60.00
+O                   1     20.00            4        80.00
+W                   1     20.00            5       100.00
+
+                                      Cumulative    Cumulative
+prch_cat    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+FHLMC               1     20.00            1        20.00
+FNMA                1     20.00            2        40.00
+GNMA                1     20.00            3        60.00
+OTHER               2     40.00            5       100.00
